@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "tipo_archivo": "plan_y_registro_compartido_de_gramatica",
   "registro_id": "estudio-japones-matias-n4-2026-10-23",
-  "revision_contenido": 178,
+  "revision_contenido": 179,
   "creado_el": "2026-10-23",
-  "actualizado_el": "2026-12-01T23:07:49.000Z",
+  "actualizado_el": "2026-12-01T23:13:41.000Z",
   "zona_horaria": "America/Santiago",
   "idioma_explicaciones": "es-CL",
   "estudiante": {
@@ -2750,7 +2750,7 @@
               "ERR-50aa0322-ef58-42b6-a5cd-3793b2609976",
               "ERR-d90ef83f-87cf-41cc-807b-7696720c6b07"
             ],
-            "fecha_ultimo": "2026-10-28",
+            "fecha_ultimo": "2026-12-01",
             "paso_intervalo": 0,
             "motivo": "Dominio receptivo contextual. Mantener seguimiento de observaciones previas sobre no asumir que oposición o inseguridad sean obligatorias; no atribuir producción."
           },
@@ -2764,7 +2764,8 @@
             "E-10f57ead-f6f6-4895-8be9-202c057e8fca",
             "E-4a6fbed3-6588-49f5-827d-55b9c28add24",
             "E-SYNC20261102-76bcc9f8-1",
-            "E-SYNC20261102-76bcc9f8-2"
+            "E-SYNC20261102-76bcc9f8-2",
+            "E-bdae5875-54d1-4986-ac9c-4818c932376a"
           ],
           "historial_cambios": [
             {
@@ -4003,11 +4004,11 @@
           "consolidacion": null,
           "repaso": {
             "requiere_repaso": true,
-            "fecha_proximo": "2026-11-14",
+            "fecha_proximo": "2026-12-02",
             "errores_abiertos_ids": [
               "ERR-8778302a-7883-4ee6-bfd3-09733df09652"
             ],
-            "fecha_ultimo": "2026-11-13"
+            "fecha_ultimo": "2026-12-01"
           },
           "evidencias_ids": [
             "E-3141d442-e86a-4d1b-9d3e-9216bf438f68",
@@ -4016,7 +4017,8 @@
             "E-e4f8e0b4-56f6-4236-ba9c-54d09b04f875",
             "E-6b14581f-3618-4c91-8b55-38afc056f107",
             "E-3f69ad9a-e506-4f3e-86a2-6a8fdd82b98a",
-            "E-523f8790-d697-4b9a-8020-4aa4654665fc"
+            "E-523f8790-d697-4b9a-8020-4aa4654665fc",
+            "E-92e96e58-85e5-4314-8786-64e3c2e1a4da"
           ],
           "historial_cambios": [
             {
@@ -22737,21 +22739,21 @@
     },
     "ejercicios": {
       "sesion_actual_id": "EX-20261111-85d54204ea90",
-      "punto_actual_id": "N4-G008",
-      "uso_actual_id": "N4-G008-U02",
+      "punto_actual_id": "N4-G015",
+      "uso_actual_id": "N4-G015-U02",
       "fase": "en_curso",
       "ejercicio_pendiente": {
-        "id": "Q-26f8a05f-593e-4124-920b-20f2bfe36829",
-        "uso_id": "N4-G008-U02",
-        "direccion": "ja_es",
-        "consigna": "友達が私に「この宿題が難しすぎて分からないんですが…」と言いました。友達は私に何を期待していますか。",
+        "id": "Q-2afb9c9b-61fd-4d25-a18a-3db14d71d746",
+        "uso_id": "N4-G015-U02",
+        "direccion": "es_ja",
+        "consigna": "Como la tarea es demasiado larga, mi hermano menor no la terminó.",
         "ayudas": []
       },
       "ultima_actividad": {
-        "evidencia_id": "E-acd4c717-6c5f-4271-8f08-60acda47ba9c",
-        "descripcion": "es_ja G009: ということを知りません correcto, tiempo y まだ correctos."
+        "evidencia_id": "E-92e96e58-85e5-4314-8786-64e3c2e1a4da",
+        "descripcion": "ja_es G008-U02 bien interpretado; すぎて pierde causalidad (recurrente)."
       },
-      "siguiente_accion": "Evaluar ja_es G008-U02 (んですが como petición implícita, interpretación); repasar errores abiertos de G008.",
+      "siguiente_accion": "Evaluar es_ja: すぎて como causa (宿題が長すぎて…終わらなかった).",
       "actividad_suspendida": {
         "ejercicio_pendiente": {
           "id": "Q-26dfdb8e-c384-4fc1-b50b-83d675b7da28",
@@ -31860,6 +31862,57 @@
         "produccion"
       ],
       "error_ids": []
+    },
+    {
+      "fecha_hora": "2026-12-01T23:13:41.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "ja_es",
+      "consigna": "友達が私に「この宿題が難しすぎて分からないんですが…」と言いました。友達は私に何を期待していますか。",
+      "primera_respuesta": "Dice algo así como: mi amigo me dijo estos deberes son demasiado difíciles y es que no entiendo cómo hacerlas. ¿Qué esperan mis amigos que yo haga? La respuesta es ayudarlo.",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-bdae5875-54d1-4986-ac9c-4818c932376a",
+      "punto_id": "N4-G008",
+      "uso_id": "N4-G008-U02",
+      "resultado": "correcta",
+      "diagnostico": "Interpreta bien んですが…: \"es que…\" como explicación que prepara una petición no dicha; deduce que espera ayuda. No lo lee como queja adversativa. Detalle: añade \"cómo hacerlas\", que no está (分からない = no entiendo la tarea).",
+      "correccion": null,
+      "destrezas_observadas": [
+        "comprension",
+        "contraste_y_contexto"
+      ],
+      "error_ids": []
+    },
+    {
+      "fecha_hora": "2026-12-01T23:13:41.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "ja_es",
+      "consigna": "友達が私に「この宿題が難しすぎて分からないんですが…」と言いました。友達は私に何を期待していますか。",
+      "primera_respuesta": "Dice algo así como: mi amigo me dijo estos deberes son demasiado difíciles y es que no entiendo cómo hacerlas. ¿Qué esperan mis amigos que yo haga? La respuesta es ayudarlo.",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-92e96e58-85e5-4314-8786-64e3c2e1a4da",
+      "punto_id": "N4-G015",
+      "uso_id": "N4-G015-U02",
+      "resultado": "parcialmente_correcta",
+      "diagnostico": "難しすぎて分からない vertido como \"demasiado difíciles y … no entiendo\": mantiene \"demasiado\" pero pierde otra vez la relación causal de すぎて (consecuencia).",
+      "correccion": "Mi amigo me dijo: \"Es que esta tarea es tan difícil que no la entiendo…\" Espera que lo ayude (explicándole o enseñándole).",
+      "destrezas_observadas": [
+        "comprension"
+      ],
+      "error_ids": [
+        "ERR-8778302a-7883-4ee6-bfd3-09733df09652"
+      ]
     }
   ],
   "errores": [
@@ -32167,8 +32220,10 @@
       "evidencia_apertura_id": "E-f5aa7f1f-42c0-4362-806a-e0391d9b1256",
       "categoria": "contexto",
       "descripcion": "Infiere correctamente cerrar la ventana o pedir que la cierre. Ajustar necesidad de adversatividad: んですが presenta antecedente y deja continuación abierta; oposición o dificultad no obligatorias y が sí puede ser adversativo en otros contextos.",
-      "estado": "abierto",
-      "evidencias_recuperacion_ids": [],
+      "estado": "en_recuperacion",
+      "evidencias_recuperacion_ids": [
+        "E-bdae5875-54d1-4986-ac9c-4818c932376a"
+      ],
       "fecha_resolucion": null
     },
     {
@@ -32376,7 +32431,8 @@
       "descripcion": "Omisión de すぎ (\"demasiado\") y de la relación causal en 重すぎて持ちにくい (se tradujo como dos cualidades coordinadas).",
       "estado": "abierto",
       "evidencias_recuperacion_ids": [],
-      "fecha_resolucion": null
+      "fecha_resolucion": null,
+      "nota_recurrencia": "2026-12-01: causalidad de すぎて vuelve a perderse (evidencia E-92e96e58-85e5-4314-8786-64e3c2e1a4da)."
     },
     {
       "id": "ERR-c263d85e-fb45-4f20-aab1-f6620a1b0a91",
@@ -35334,6 +35390,18 @@
         "ERR-ee46da21-de78-4fda-8ea7-4d9ee0c7dff0"
       ],
       "descripcion": "Ejercicio es_ja G009 correcto; avance de recuperación en errores de G009."
+    },
+    {
+      "id": "EV-9309c543-f099-4ac6-95d1-35e9b5a4a4d9",
+      "fecha_hora": "2026-12-01T23:13:41.000Z",
+      "conversacion": "ejercicios",
+      "tipo": "intento",
+      "referencias_ids": [
+        "E-bdae5875-54d1-4986-ac9c-4818c932376a",
+        "E-92e96e58-85e5-4314-8786-64e3c2e1a4da",
+        "EX-20261111-85d54204ea90"
+      ],
+      "descripcion": "Ejercicio ja_es G008-U02 correcto; recurre pérdida de causalidad de すぎて."
     }
   ],
   "instrucciones_para_iniciar": {
