@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "tipo_archivo": "plan_y_registro_compartido_de_gramatica",
   "registro_id": "estudio-japones-matias-n4-2026-10-23",
-  "revision_contenido": 173,
+  "revision_contenido": 174,
   "creado_el": "2026-10-23",
-  "actualizado_el": "2026-12-01T21:02:41.000Z",
+  "actualizado_el": "2026-12-01T21:22:11.000Z",
   "zona_horaria": "America/Santiago",
   "idioma_explicaciones": "es-CL",
   "estudiante": {
@@ -1588,9 +1588,10 @@
             "requiere_repaso": true,
             "fecha_proximo": "2026-11-14",
             "errores_abiertos_ids": [
-              "ERR-b5a355c8-3493-4c55-a4cc-67f4bbd04189"
+              "ERR-b5a355c8-3493-4c55-a4cc-67f4bbd04189",
+              "ERR-5893ba80-eeee-400e-8b1b-638b372f8d92"
             ],
-            "fecha_ultimo": "2026-11-13",
+            "fecha_ultimo": "2026-12-01",
             "paso_intervalo": 0,
             "motivo": null
           },
@@ -1617,7 +1618,8 @@
             "E-3cb95eea-166c-4fb9-bbb3-5bc275eb2d98",
             "E-9c59dc60-3e0f-4b5b-b74f-ad335ece481d",
             "E-4cfda073-60aa-4c91-8583-ceb6ac81b6f4",
-            "E-fb662480-600b-4be4-9b65-d8c0c7a6210f"
+            "E-fb662480-600b-4be4-9b65-d8c0c7a6210f",
+            "E-dee88e9a-b2d0-4cad-b6a7-65205b317f77"
           ],
           "historial_cambios": [
             {
@@ -1725,7 +1727,8 @@
             "E-4ec7f52c-7e62-445c-aa8f-6e394b2d5cf0",
             "E-18dde9ab-011f-44fb-8844-8d6ddb870535",
             "E-5879203c-4710-4b25-93e8-4379693ae73b",
-            "E-8f6dbc13-b71b-43b2-87cb-3edf92b07766"
+            "E-8f6dbc13-b71b-43b2-87cb-3edf92b07766",
+            "E-1e1be83b-b035-4a9a-b4a0-866278a6759b"
           ],
           "historial_cambios": [
             {
@@ -2021,7 +2024,8 @@
             "E-f5a307c0-dcef-4457-878b-e3677964af79",
             "E-b5d16ebc-18e2-42f0-acfb-c7dab7f313f2",
             "E-a27ee96b-7972-4c01-9e8e-7312284df032",
-            "E-b99c1faf-0e89-4360-acb0-1bbac075cc4b"
+            "E-b99c1faf-0e89-4360-acb0-1bbac075cc4b",
+            "E-55b4a9d7-6a62-4541-a3e0-af578e26816d"
           ],
           "historial_cambios": [
             {
@@ -22733,17 +22737,17 @@
       "uso_actual_id": "N4-G003-U02",
       "fase": "en_curso",
       "ejercicio_pendiente": {
-        "id": "Q-496e151d-7f9b-443d-82a6-75f801b3454d",
+        "id": "Q-9d17af8d-a268-40a6-a079-0854e0bd918e",
         "uso_id": "N4-G003-U02",
-        "direccion": "es_ja",
-        "consigna": "Mi hermano menor piensa que estoy durmiendo, pero estoy leyendo un libro en mi habitación.",
+        "direccion": "ja_es",
+        "consigna": "友達は私がこの本を読んだと思っていますが、私はまだ読んでいません。",
         "ayudas": []
       },
       "ultima_actividad": {
-        "evidencia_id": "E-8f6dbc13-b71b-43b2-87cb-3edf92b07766",
-        "descripcion": "es_ja: 思います con tercera persona (2ª vez), 部屋に por 部屋で, 言いました por 言っています. Autocorrigió ますと→と en la cita."
+        "evidencia_id": "E-1e1be83b-b035-4a9a-b4a0-866278a6759b",
+        "descripcion": "es_ja: 思っている y 部屋で correctos (recuperación). \"buya\" por へや a verificar."
       },
-      "siguiente_accion": "Evaluar es_ja: 思っています con 弟 como sujeto + 部屋で + ている.",
+      "siguiente_accion": "Evaluar ja_es: 思っている + まだ…ていません. Cerrar G003-U02 con otra producción correcta en contexto distinto.",
       "actividad_suspendida": {
         "ejercicio_pendiente": {
           "id": "Q-26dfdb8e-c384-4fc1-b50b-83d675b7da28",
@@ -31578,6 +31582,82 @@
         "formacion"
       ],
       "error_ids": []
+    },
+    {
+      "fecha_hora": "2026-12-01T21:22:11.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "es_ja",
+      "consigna": "Mi hermano menor piensa que estoy durmiendo, pero estoy leyendo un libro en mi habitación.",
+      "primera_respuesta": "弟は私が寝ていると思っているけど、Watashi wa buya de honを読んでいます。",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-1e1be83b-b035-4a9a-b4a0-866278a6759b",
+      "punto_id": "N4-G003",
+      "uso_id": "N4-G003-U02",
+      "resultado": "correcta",
+      "diagnostico": "弟は…と思っている: 思う con tercera persona en forma ている, recupera el error de los ejercicios 12 y 14. Registro llano en 思っているけど y cortés en 読んでいます (mezcla aceptable en habla).",
+      "correccion": null,
+      "destrezas_observadas": [
+        "formacion",
+        "produccion"
+      ],
+      "error_ids": []
+    },
+    {
+      "fecha_hora": "2026-12-01T21:22:11.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "es_ja",
+      "consigna": "Mi hermano menor piensa que estoy durmiendo, pero estoy leyendo un libro en mi habitación.",
+      "primera_respuesta": "弟は私が寝ていると思っているけど、Watashi wa buya de honを読んでいます。",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-55b4a9d7-6a62-4541-a3e0-af578e26816d",
+      "punto_id": "N4-G005",
+      "uso_id": "N4-G005-U01",
+      "resultado": "correcta",
+      "diagnostico": "Cita/enlace con と…けど bien construido; 私が寝ている dentro de la subordinada con が.",
+      "correccion": null,
+      "destrezas_observadas": [
+        "formacion"
+      ],
+      "error_ids": []
+    },
+    {
+      "fecha_hora": "2026-12-01T21:22:11.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "es_ja",
+      "consigna": "Mi hermano menor piensa que estoy durmiendo, pero estoy leyendo un libro en mi habitación.",
+      "primera_respuesta": "弟は私が寝ていると思っているけど、Watashi wa buya de honを読んでいます。",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-dee88e9a-b2d0-4cad-b6a7-65205b317f77",
+      "punto_id": "N4-G003",
+      "uso_id": "N4-G003-U01",
+      "resultado": "variante_valida",
+      "diagnostico": "部屋で本を読んでいます: で de lugar correcto (recupera 部屋に→部屋で). \"buya\" en lugar de heya (部屋 se lee へや): posible errata de teclado o desconocimiento de la lectura; verificar. Mezcla de escrituras (romaji y kana) aceptada.",
+      "correccion": "弟は私が寝ていると思っているけど、私は部屋で本を読んでいます。",
+      "destrezas_observadas": [
+        "formacion",
+        "produccion"
+      ],
+      "error_ids": [
+        "ERR-5893ba80-eeee-400e-8b1b-638b372f8d92"
+      ]
     }
   ],
   "errores": [
@@ -32094,8 +32174,10 @@
       "evidencia_apertura_id": "E-18dde9ab-011f-44fb-8844-8d6ddb870535",
       "categoria": "gramatical",
       "descripcion": "Tercera persona con 思います y cambio de 言う a 思う: \"mi mamá dice\" → 母は…と言っています; si fuera pensamiento, 思っています.",
-      "estado": "abierto",
-      "evidencias_recuperacion_ids": [],
+      "estado": "en_recuperacion",
+      "evidencias_recuperacion_ids": [
+        "E-1e1be83b-b035-4a9a-b4a0-866278a6759b"
+      ],
       "fecha_resolucion": null,
       "nota_recurrencia": "2026-12-01: reaparece (evidencia E-8f6dbc13-b71b-43b2-87cb-3edf92b07766)."
     },
@@ -32105,8 +32187,10 @@
       "evidencia_apertura_id": "E-8f6dbc13-b71b-43b2-87cb-3edf92b07766",
       "categoria": "gramatical",
       "descripcion": "Reaparece 思います con sujeto de tercera persona: 母は…と思います → 思っています (persona y aspecto). Se suma al error abierto de la sesión anterior.",
-      "estado": "abierto",
-      "evidencias_recuperacion_ids": [],
+      "estado": "en_recuperacion",
+      "evidencias_recuperacion_ids": [
+        "E-1e1be83b-b035-4a9a-b4a0-866278a6759b"
+      ],
       "fecha_resolucion": null
     },
     {
@@ -32115,6 +32199,18 @@
       "evidencia_apertura_id": "E-8f6dbc13-b71b-43b2-87cb-3edf92b07766",
       "categoria": "gramatical_n5_particula",
       "descripcion": "Lugar de una acción con に: 部屋に遊んでいる → 部屋で遊んでいる (で marca el lugar donde ocurre la acción; に, destino o existencia). Base N5 que conviene verificar.",
+      "estado": "en_recuperacion",
+      "evidencias_recuperacion_ids": [
+        "E-dee88e9a-b2d0-4cad-b6a7-65205b317f77"
+      ],
+      "fecha_resolucion": null
+    },
+    {
+      "id": "ERR-5893ba80-eeee-400e-8b1b-638b372f8d92",
+      "uso_id": "N4-G003-U01",
+      "evidencia_apertura_id": "E-dee88e9a-b2d0-4cad-b6a7-65205b317f77",
+      "categoria": "lectura",
+      "descripcion": "\"buya\" por へや (部屋). Verificar si es errata o lectura on-yomi de 部; 部屋 es lectura especial.",
       "estado": "abierto",
       "evidencias_recuperacion_ids": [],
       "fecha_resolucion": null
@@ -34944,6 +35040,20 @@
         "EX-20261111-85d54204ea90"
       ],
       "descripcion": "Ejercicio es_ja G003-U02/G005-U01: recurre 思います con tercera persona; nuevo error 部屋に/で."
+    },
+    {
+      "id": "EV-2e9ed0ee-ed2a-48ed-9c92-1b0c94a00e4a",
+      "fecha_hora": "2026-12-01T21:22:11.000Z",
+      "conversacion": "ejercicios",
+      "tipo": "intento",
+      "referencias_ids": [
+        "E-1e1be83b-b035-4a9a-b4a0-866278a6759b",
+        "E-55b4a9d7-6a62-4541-a3e0-af578e26816d",
+        "E-dee88e9a-b2d0-4cad-b6a7-65205b317f77",
+        "ERR-5893ba80-eeee-400e-8b1b-638b372f8d92",
+        "EX-20261111-85d54204ea90"
+      ],
+      "descripcion": "Ejercicio es_ja de recuperación: 思っている y 部屋で correctos; errores previos en recuperación; verificar lectura へや."
     }
   ],
   "instrucciones_para_iniciar": {
