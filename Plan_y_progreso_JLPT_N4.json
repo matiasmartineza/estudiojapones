@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "tipo_archivo": "plan_y_registro_compartido_de_gramatica",
   "registro_id": "estudio-japones-matias-n4-2026-10-23",
-  "revision_contenido": 174,
+  "revision_contenido": 175,
   "creado_el": "2026-10-23",
-  "actualizado_el": "2026-12-01T21:22:11.000Z",
+  "actualizado_el": "2026-12-01T21:25:57.000Z",
   "zona_horaria": "America/Santiago",
   "idioma_explicaciones": "es-CL",
   "estudiante": {
@@ -1619,7 +1619,8 @@
             "E-9c59dc60-3e0f-4b5b-b74f-ad335ece481d",
             "E-4cfda073-60aa-4c91-8583-ceb6ac81b6f4",
             "E-fb662480-600b-4be4-9b65-d8c0c7a6210f",
-            "E-dee88e9a-b2d0-4cad-b6a7-65205b317f77"
+            "E-dee88e9a-b2d0-4cad-b6a7-65205b317f77",
+            "E-ac69c6cc-acc4-4829-a87f-82b688460981"
           ],
           "historial_cambios": [
             {
@@ -1728,7 +1729,8 @@
             "E-18dde9ab-011f-44fb-8844-8d6ddb870535",
             "E-5879203c-4710-4b25-93e8-4379693ae73b",
             "E-8f6dbc13-b71b-43b2-87cb-3edf92b07766",
-            "E-1e1be83b-b035-4a9a-b4a0-866278a6759b"
+            "E-1e1be83b-b035-4a9a-b4a0-866278a6759b",
+            "E-ae9ce91b-f019-4007-af2d-aca41c6e5a89"
           ],
           "historial_cambios": [
             {
@@ -22737,17 +22739,17 @@
       "uso_actual_id": "N4-G003-U02",
       "fase": "en_curso",
       "ejercicio_pendiente": {
-        "id": "Q-9d17af8d-a268-40a6-a079-0854e0bd918e",
+        "id": "Q-479fd590-100c-44cc-b98b-c119ff551a56",
         "uso_id": "N4-G003-U02",
-        "direccion": "ja_es",
-        "consigna": "友達は私がこの本を読んだと思っていますが、私はまだ読んでいません。",
+        "direccion": "es_ja",
+        "consigna": "Mi mamá piensa que mi amigo vendrá mañana, pero él dice que no sabe si vendrá.",
         "ayudas": []
       },
       "ultima_actividad": {
-        "evidencia_id": "E-1e1be83b-b035-4a9a-b4a0-866278a6759b",
-        "descripcion": "es_ja: 思っている y 部屋で correctos (recuperación). \"buya\" por へや a verificar."
+        "evidencia_id": "E-ae9ce91b-f019-4007-af2d-aca41c6e5a89",
+        "descripcion": "ja_es: 思っています y まだ…ていません; omitió \"todavía\"."
       },
-      "siguiente_accion": "Evaluar ja_es: 思っている + まだ…ていません. Cerrar G003-U02 con otra producción correcta en contexto distinto.",
+      "siguiente_accion": "Evaluar es_ja: 思っている + と言っています + かどうか. Segunda producción de G003-U02 en contexto distinto para cerrar errores.",
       "actividad_suspendida": {
         "ejercicio_pendiente": {
           "id": "Q-26dfdb8e-c384-4fc1-b50b-83d675b7da28",
@@ -31658,6 +31660,54 @@
       "error_ids": [
         "ERR-5893ba80-eeee-400e-8b1b-638b372f8d92"
       ]
+    },
+    {
+      "fecha_hora": "2026-12-01T21:25:57.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "ja_es",
+      "consigna": "友達は私がこの本を読んだと思っていますが、私はまだ読んでいません。",
+      "primera_respuesta": "Mi amigo piensa que yo leí este libro, pero yo no lo he leído.",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-ae9ce91b-f019-4007-af2d-aca41c6e5a89",
+      "punto_id": "N4-G003",
+      "uso_id": "N4-G003-U02",
+      "resultado": "correcta",
+      "diagnostico": "思っています → \"piensa\" con 友達 como sujeto y 私が読んだ como contenido del pensamiento; ámbito correcto.",
+      "correccion": null,
+      "destrezas_observadas": [
+        "comprension"
+      ],
+      "error_ids": []
+    },
+    {
+      "fecha_hora": "2026-12-01T21:25:57.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "ja_es",
+      "consigna": "友達は私がこの本を読んだと思っていますが、私はまだ読んでいません。",
+      "primera_respuesta": "Mi amigo piensa que yo leí este libro, pero yo no lo he leído.",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-ac69c6cc-acc4-4829-a87f-82b688460981",
+      "punto_id": "N4-G003",
+      "uso_id": "N4-G003-U01",
+      "resultado": "variante_valida",
+      "diagnostico": "まだ読んでいません traducido sin \"todavía\": \"no lo he leído\" pierde la expectativa de que se leerá después. 読んでいません (aspecto resultante/experiencia) bien interpretado.",
+      "correccion": "Mi amigo piensa que yo leí este libro, pero todavía no lo he leído.",
+      "destrezas_observadas": [
+        "comprension"
+      ],
+      "error_ids": []
     }
   ],
   "errores": [
@@ -35054,6 +35104,18 @@
         "EX-20261111-85d54204ea90"
       ],
       "descripcion": "Ejercicio es_ja de recuperación: 思っている y 部屋で correctos; errores previos en recuperación; verificar lectura へや."
+    },
+    {
+      "id": "EV-2e9a440e-4c2a-43d8-8f60-4ddf2bcebd74",
+      "fecha_hora": "2026-12-01T21:25:57.000Z",
+      "conversacion": "ejercicios",
+      "tipo": "intento",
+      "referencias_ids": [
+        "E-ae9ce91b-f019-4007-af2d-aca41c6e5a89",
+        "E-ac69c6cc-acc4-4829-a87f-82b688460981",
+        "EX-20261111-85d54204ea90"
+      ],
+      "descripcion": "Ejercicio ja_es G003: correcto salvo omisión de \"todavía\"."
     }
   ],
   "instrucciones_para_iniciar": {
