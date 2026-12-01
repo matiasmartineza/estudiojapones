@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "tipo_archivo": "plan_y_registro_compartido_de_gramatica",
   "registro_id": "estudio-japones-matias-n4-2026-10-23",
-  "revision_contenido": 176,
+  "revision_contenido": 177,
   "creado_el": "2026-10-23",
-  "actualizado_el": "2026-12-01T21:35:16.000Z",
+  "actualizado_el": "2026-12-01T21:53:11.000Z",
   "zona_horaria": "America/Santiago",
   "idioma_explicaciones": "es-CL",
   "estudiante": {
@@ -1620,7 +1620,8 @@
             "E-4cfda073-60aa-4c91-8583-ceb6ac81b6f4",
             "E-fb662480-600b-4be4-9b65-d8c0c7a6210f",
             "E-dee88e9a-b2d0-4cad-b6a7-65205b317f77",
-            "E-ac69c6cc-acc4-4829-a87f-82b688460981"
+            "E-ac69c6cc-acc4-4829-a87f-82b688460981",
+            "E-c82e0f52-beec-49aa-8f3b-e46024b619e9"
           ],
           "historial_cambios": [
             {
@@ -2873,12 +2874,13 @@
           "consolidacion": null,
           "repaso": {
             "requiere_repaso": true,
-            "fecha_proximo": "2026-10-28",
+            "fecha_proximo": "2026-12-02",
             "errores_abiertos_ids": [
               "ERR-3e5ae911-aaed-4ddb-be4b-794502433317",
-              "ERR-ee46da21-de78-4fda-8ea7-4d9ee0c7dff0"
+              "ERR-ee46da21-de78-4fda-8ea7-4d9ee0c7dff0",
+              "ERR-ea5a524e-54dc-445d-a8bf-cc240ee8d80f"
             ],
-            "fecha_ultimo": "2026-10-27",
+            "fecha_ultimo": "2026-12-01",
             "paso_intervalo": 0
           },
           "evidencias_ids": [
@@ -2900,7 +2902,8 @@
             "E-eb54cd32-c42b-480e-90eb-9f5c5d4a9687",
             "E-edfc9073-8b30-4aea-9f4d-d285e267e1dc",
             "E-a84ce94d-55a5-456b-a99a-8cd3e0d68e69",
-            "E-SYNC20261102-76bcc9f8-20"
+            "E-SYNC20261102-76bcc9f8-20",
+            "E-bead42db-b5f9-42c5-b178-083d387aa190"
           ],
           "historial_cambios": [
             {
@@ -22739,17 +22742,17 @@
       "uso_actual_id": "N4-G009-U01",
       "fase": "en_curso",
       "ejercicio_pendiente": {
-        "id": "Q-e2bb70b3-defc-400d-acb1-eb6a350a35b1",
+        "id": "Q-5bae0a45-8007-4144-a5f0-aad682126895",
         "uso_id": "N4-G009-U01",
-        "direccion": "ja_es",
-        "consigna": "友達が会社をやめるということを、母はまだ知らないと思います。",
+        "direccion": "es_ja",
+        "consigna": "Mi mamá todavía no sabe que mi hermano menor olvidó su tarea.",
         "ayudas": []
       },
       "ultima_actividad": {
-        "evidencia_id": "E-5901be1a-e003-4075-bb51-de21a8956ce6",
-        "descripcion": "es_ja: 思っています + と言っています + かどうか correctos (2ª producción). Errores 思います 3ª persona y かどうか sin comillas resueltos."
+        "evidencia_id": "E-bead42db-b5f9-42c5-b178-083d387aa190",
+        "descripcion": "ja_es G009: entendió \"sabe que\" (no si). Tradujo やめる como pasado."
       },
-      "siguiente_accion": "Evaluar ja_es G009 (ということ) y repasar errores abiertos de G009 (sabe que / sabe si; falta という).",
+      "siguiente_accion": "Evaluar es_ja G009: ということを知らない + 忘れた (pasado) + まだ; recuperar falta de という y tiempo.",
       "actividad_suspendida": {
         "ejercicio_pendiente": {
           "id": "Q-26dfdb8e-c384-4fc1-b50b-83d675b7da28",
@@ -31783,6 +31786,56 @@
         "formacion"
       ],
       "error_ids": []
+    },
+    {
+      "fecha_hora": "2026-12-01T21:53:11.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "ja_es",
+      "consigna": "友達が会社をやめるということを、母はまだ知らないと思います。",
+      "primera_respuesta": "Pienso que mi mamá aún no sabe que mi amigo dejó la empresa.",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-bead42db-b5f9-42c5-b178-083d387aa190",
+      "punto_id": "N4-G009",
+      "uso_id": "N4-G009-U01",
+      "resultado": "parcialmente_correcta",
+      "diagnostico": "ということを知らない entendido como \"no sabe que\" (hecho, no pregunta): recupera la distinción sabe que / sabe si. Error de tiempo: 会社をやめる (presente) = \"va a dejar/dejará\", no \"dejó\" (やめた).",
+      "correccion": "Pienso que mi mamá todavía no sabe que mi amigo va a dejar la empresa.",
+      "destrezas_observadas": [
+        "comprension"
+      ],
+      "error_ids": [
+        "ERR-ea5a524e-54dc-445d-a8bf-cc240ee8d80f"
+      ]
+    },
+    {
+      "fecha_hora": "2026-12-01T21:53:11.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "ja_es",
+      "consigna": "友達が会社をやめるということを、母はまだ知らないと思います。",
+      "primera_respuesta": "Pienso que mi mamá aún no sabe que mi amigo dejó la empresa.",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-c82e0f52-beec-49aa-8f3b-e46024b619e9",
+      "punto_id": "N4-G003",
+      "uso_id": "N4-G003-U01",
+      "resultado": "correcta",
+      "diagnostico": "…と思います traducido como \"pienso\" (primera persona) y まだ…ない como \"aún no\": estructura global bien leída.",
+      "correccion": null,
+      "destrezas_observadas": [
+        "comprension"
+      ],
+      "error_ids": []
     }
   ],
   "errores": [
@@ -32009,8 +32062,10 @@
       "evidencia_apertura_id": "E-575ed1ba-ca19-41ee-8f39-d600ad9a462c",
       "categoria": "formacion",
       "descripcion": "Reconoce comprobación de conocimiento; precisar sabe que frente a sabe si. Se presenta el contenido como hecho.",
-      "estado": "abierto",
-      "evidencias_recuperacion_ids": [],
+      "estado": "en_recuperacion",
+      "evidencias_recuperacion_ids": [
+        "E-bead42db-b5f9-42c5-b178-083d387aa190"
+      ],
       "fecha_resolucion": null
     },
     {
@@ -32342,6 +32397,16 @@
       "evidencia_apertura_id": "E-dee88e9a-b2d0-4cad-b6a7-65205b317f77",
       "categoria": "lectura",
       "descripcion": "\"buya\" por へや (部屋). Verificar si es errata o lectura on-yomi de 部; 部屋 es lectura especial.",
+      "estado": "abierto",
+      "evidencias_recuperacion_ids": [],
+      "fecha_resolucion": null
+    },
+    {
+      "id": "ERR-ea5a524e-54dc-445d-a8bf-cc240ee8d80f",
+      "uso_id": "N4-G009-U01",
+      "evidencia_apertura_id": "E-bead42db-b5f9-42c5-b178-083d387aa190",
+      "categoria": "gramatical",
+      "descripcion": "Tiempo de la subordinada con ということ: やめる (presente/futuro) leído como pasado (\"dejó\"). El tiempo de la subordinada se interpreta respecto al momento del hecho.",
       "estado": "abierto",
       "evidencias_recuperacion_ids": [],
       "fecha_resolucion": null
@@ -35213,6 +35278,19 @@
         "ERR-c502e8f6-e9df-40b3-9c31-14d831d98942"
       ],
       "descripcion": "Ejercicio es_ja G003-U02/G007-U01/G005-U01 correcto; se resuelven dos errores con doble evidencia."
+    },
+    {
+      "id": "EV-3a1c256a-6f5d-4af5-8f97-88e32bb9fdae",
+      "fecha_hora": "2026-12-01T21:53:11.000Z",
+      "conversacion": "ejercicios",
+      "tipo": "intento",
+      "referencias_ids": [
+        "E-bead42db-b5f9-42c5-b178-083d387aa190",
+        "E-c82e0f52-beec-49aa-8f3b-e46024b619e9",
+        "ERR-ea5a524e-54dc-445d-a8bf-cc240ee8d80f",
+        "EX-20261111-85d54204ea90"
+      ],
+      "descripcion": "Ejercicio ja_es G009: \"sabe que\" correcto; error de tiempo en やめる."
     }
   ],
   "instrucciones_para_iniciar": {
