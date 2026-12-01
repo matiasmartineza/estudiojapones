@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "tipo_archivo": "plan_y_registro_compartido_de_gramatica",
   "registro_id": "estudio-japones-matias-n4-2026-10-23",
-  "revision_contenido": 179,
+  "revision_contenido": 180,
   "creado_el": "2026-10-23",
-  "actualizado_el": "2026-12-01T23:13:41.000Z",
+  "actualizado_el": "2026-12-01T23:17:50.000Z",
   "zona_horaria": "America/Santiago",
   "idioma_explicaciones": "es-CL",
   "estudiante": {
@@ -4004,7 +4004,7 @@
           "consolidacion": null,
           "repaso": {
             "requiere_repaso": true,
-            "fecha_proximo": "2026-12-02",
+            "fecha_proximo": "2026-12-04",
             "errores_abiertos_ids": [
               "ERR-8778302a-7883-4ee6-bfd3-09733df09652"
             ],
@@ -4018,7 +4018,8 @@
             "E-6b14581f-3618-4c91-8b55-38afc056f107",
             "E-3f69ad9a-e506-4f3e-86a2-6a8fdd82b98a",
             "E-523f8790-d697-4b9a-8020-4aa4654665fc",
-            "E-92e96e58-85e5-4314-8786-64e3c2e1a4da"
+            "E-92e96e58-85e5-4314-8786-64e3c2e1a4da",
+            "E-b4a3b531-f174-4f7b-ae4e-43db8e3c54ad"
           ],
           "historial_cambios": [
             {
@@ -22739,21 +22740,21 @@
     },
     "ejercicios": {
       "sesion_actual_id": "EX-20261111-85d54204ea90",
-      "punto_actual_id": "N4-G015",
-      "uso_actual_id": "N4-G015-U02",
+      "punto_actual_id": "N4-G016",
+      "uso_actual_id": "N4-G016-U01",
       "fase": "en_curso",
       "ejercicio_pendiente": {
-        "id": "Q-2afb9c9b-61fd-4d25-a18a-3db14d71d746",
-        "uso_id": "N4-G015-U02",
-        "direccion": "es_ja",
-        "consigna": "Como la tarea es demasiado larga, mi hermano menor no la terminó.",
+        "id": "Q-6bdbc0ea-dc34-407a-86ec-f54e4eca39fd",
+        "uso_id": "N4-G016-U01",
+        "direccion": "ja_es",
+        "consigna": "母は部屋が寒いと言っていますが、弟は暑がって窓を開けました。",
         "ayudas": []
       },
       "ultima_actividad": {
-        "evidencia_id": "E-92e96e58-85e5-4314-8786-64e3c2e1a4da",
-        "descripcion": "ja_es G008-U02 bien interpretado; すぎて pierde causalidad (recurrente)."
+        "evidencia_id": "E-b4a3b531-f174-4f7b-ae4e-43db8e3c54ad",
+        "descripcion": "es_ja G015-U02: すぎて causal correcto (recuperación)."
       },
-      "siguiente_accion": "Evaluar es_ja: すぎて como causa (宿題が長すぎて…終わらなかった).",
+      "siguiente_accion": "Evaluar ja_es G016-U01 (暑がる: sensación observada de tercero) + と言っています.",
       "actividad_suspendida": {
         "ejercicio_pendiente": {
           "id": "Q-26dfdb8e-c384-4fc1-b50b-83d675b7da28",
@@ -31913,6 +31914,31 @@
       "error_ids": [
         "ERR-8778302a-7883-4ee6-bfd3-09733df09652"
       ]
+    },
+    {
+      "fecha_hora": "2026-12-01T23:17:50.000Z",
+      "fecha_local": "2026-12-01",
+      "sesion_id": "EX-20261111-85d54204ea90",
+      "conversacion": "ejercicios",
+      "tipo": "ejercicio",
+      "direccion": "es_ja",
+      "consigna": "Como la tarea es demasiado larga, mi hermano menor no la terminó.",
+      "primera_respuesta": "宿題が長すぎて弟は終わりませんでした。",
+      "autocorrecciones": [],
+      "ayudas": [],
+      "contexto_nuevo": true,
+      "autonoma": true,
+      "id": "E-b4a3b531-f174-4f7b-ae4e-43db8e3c54ad",
+      "punto_id": "N4-G015",
+      "uso_id": "N4-G015-U02",
+      "resultado": "correcta",
+      "diagnostico": "宿題が長すぎて、…終わりませんでした: すぎて como causa de la consecuencia, producido correctamente. Recupera la causalidad perdida en ejercicios 4, 11 y 20. Variantes naturales: 弟は宿題が終わらなかった / 弟は宿題を終えられなかった (終わる intransitivo; 弟 como tema experimentador).",
+      "correccion": null,
+      "destrezas_observadas": [
+        "formacion",
+        "produccion"
+      ],
+      "error_ids": []
     }
   ],
   "errores": [
@@ -32385,8 +32411,10 @@
       "evidencia_apertura_id": "E-f8d281af-9cb4-43f1-8593-48481f5ad2f2",
       "categoria": "gramatical",
       "descripcion": "Causalidad perdida: \"no quiere hacerla porque es demasiado difícil\" requiere 難しすぎるので／から antes del resultado.",
-      "estado": "abierto",
-      "evidencias_recuperacion_ids": [],
+      "estado": "en_recuperacion",
+      "evidencias_recuperacion_ids": [
+        "E-b4a3b531-f174-4f7b-ae4e-43db8e3c54ad"
+      ],
       "fecha_resolucion": null
     },
     {
@@ -32429,8 +32457,10 @@
       "evidencia_apertura_id": "E-3f69ad9a-e506-4f3e-86a2-6a8fdd82b98a",
       "categoria": "semantico",
       "descripcion": "Omisión de すぎ (\"demasiado\") y de la relación causal en 重すぎて持ちにくい (se tradujo como dos cualidades coordinadas).",
-      "estado": "abierto",
-      "evidencias_recuperacion_ids": [],
+      "estado": "en_recuperacion",
+      "evidencias_recuperacion_ids": [
+        "E-b4a3b531-f174-4f7b-ae4e-43db8e3c54ad"
+      ],
       "fecha_resolucion": null,
       "nota_recurrencia": "2026-12-01: causalidad de すぎて vuelve a perderse (evidencia E-92e96e58-85e5-4314-8786-64e3c2e1a4da)."
     },
@@ -35402,6 +35432,19 @@
         "EX-20261111-85d54204ea90"
       ],
       "descripcion": "Ejercicio ja_es G008-U02 correcto; recurre pérdida de causalidad de すぎて."
+    },
+    {
+      "id": "EV-fa708aec-6067-4e78-ad69-c7f325af937b",
+      "fecha_hora": "2026-12-01T23:17:50.000Z",
+      "conversacion": "ejercicios",
+      "tipo": "intento",
+      "referencias_ids": [
+        "E-b4a3b531-f174-4f7b-ae4e-43db8e3c54ad",
+        "EX-20261111-85d54204ea90",
+        "ERR-b178d581-85b7-43f8-b734-f3253be491d9",
+        "ERR-8778302a-7883-4ee6-bfd3-09733df09652"
+      ],
+      "descripcion": "Ejercicio es_ja G015-U02 correcto; errores de causalidad de すぎて en recuperación."
     }
   ],
   "instrucciones_para_iniciar": {
